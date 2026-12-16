@@ -1,4 +1,4 @@
-# Tokens Lisérgicos · lista de pedidos
+# Tokens Antoken · lista de pedidos
 
 Site (GitHub Pages, pasta `docs/`) pra galera listar quantos tokens dupla-face quer de cada arte.
 R$ 5 cada, mínimo de 10 por arte somando os pedidos de todo mundo.
