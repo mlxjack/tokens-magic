@@ -118,7 +118,7 @@
     const list = [...map.values()].sort((a, b) => b.total - a.total);
     $("#people").innerHTML = list.length ? list.map(p => `<div class="person">
       <div class="person-head"><div class="person-name"><span class="avatar" style="background:${colorFor(p.name)}">${esc(initials(p.name))}</span><span>${esc(p.name)}</span></div>
-      <div class="person-total">${p.total} carta${p.total > 1 ? "s" : ""}<b>${brl(p.total * PRICE)}</b></div></div>
+      <div class="person-total"><b>${p.total}</b>carta${p.total > 1 ? "s" : ""}</div></div>
       <ul>${[...p.items].map(([l, q]) => `<li><span>${esc(l)}</span><span class="q">×${q}</span></li>`).join("")}</ul></div>`).join("")
       : `<p class="empty">Ninguém entrou na lista ainda. Seja a primeira pessoa!</p>`;
   }
