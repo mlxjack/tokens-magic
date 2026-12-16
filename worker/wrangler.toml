@@ -1,0 +1,16 @@
+name = "tokens-magic-api"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[durable_objects.bindings]]
+name = "BOARD"
+class_name = "Board"
+
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "1101"
+simple = { limit = 60, period = 60 }
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Board"]
