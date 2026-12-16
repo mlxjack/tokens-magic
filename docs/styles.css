@@ -79,7 +79,7 @@ b{font-weight:700}
 @keyframes marq{to{transform:translateX(-50%)}}
 
 /* números */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:80px clamp(16px,5vw,72px) 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:80px clamp(16px,5vw,72px) 0}
 .stat{background:var(--ink);padding:28px 24px;display:flex;flex-direction:column;gap:6px}
 .stat-n{font-family:var(--display);font-size:clamp(36px,4vw,56px);line-height:1;color:var(--gold)}
 .stat:nth-child(2) .stat-n{color:var(--lime)}
@@ -87,7 +87,7 @@ b{font-weight:700}
 .stat:nth-child(4) .stat-n{color:var(--pink)}
 .stat-l{color:var(--muted);font-size:14px}
 .stat-l small{opacity:.7}
-@media (max-width:760px){.stats{grid-template-columns:1fr 1fr}.stat{padding:20px 16px}}
+@media (max-width:760px){.stat{padding:18px 12px}.stat-l{font-size:13px}}
 
 /* como funciona */
 section.how,section.tokens,section.summary,section.admin-panel{padding:100px clamp(16px,5vw,72px) 0}

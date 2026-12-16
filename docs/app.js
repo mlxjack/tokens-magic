@@ -86,7 +86,7 @@
       if (prev != null && prev < MIN && n >= MIN && !reduce) gsap.fromTo($(".badge", el), { scale: 0, rotate: -20 }, { scale: 1, rotate: 0, ease: "back.out(2.5)", duration: .7 });
     }
     applyFilter();
-    countUp("cards", cards); countUp("done", done); countUp("people", people.size); countUp("money", cards * PRICE, true);
+    countUp("cards", cards); countUp("done", done); countUp("people", people.size);
     renderPeople(); renderMine();
     if (current) fillModal(current, false);
     if (adminKey) renderAdmin();
