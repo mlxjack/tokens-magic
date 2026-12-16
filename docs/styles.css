@@ -226,7 +226,8 @@ section.how,section.tokens,section.summary,section.admin-panel{padding:100px cla
   .modal{place-items:end center}
   .sheet{grid-template-columns:1fr;width:100%;max-height:94svh;border-radius:26px 26px 0 0;overflow-y:auto;display:block}
   .sheet-media{height:auto}
-  .view-mockup img{aspect-ratio:3/2;height:auto}
+  .view-mockup img{aspect-ratio:3/2;height:auto;max-height:86svh}
+  .art{max-width:min(300px,calc((90svh - 110px) * 0.714))}
   .view-art{padding:70px 14px 14px}
   .sheet-body{overflow:visible;padding:26px 20px 40px}
 }
