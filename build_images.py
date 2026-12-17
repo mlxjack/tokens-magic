@@ -24,6 +24,7 @@ T = [  # id, nome, linha, mockup, frente, verso
  ("zombie-soldier-2","Zombie // Soldier","Edição II","Mockup - zumbi soldado v2.png","zumbi soldado costas v2.png","zumbi soldado frente v2.png"),
  ("dragon-5-6-1","Dragon 5/5 // Dragon 6/6","Edição I","Mockup - Dragão 5 e 6 v1.png","Dragão 5 e 6 v1 - Dragão adormecido sob aurora boreal.png","Dragão 5 e 6 v1 Dragão vermelho de cabeça para baixo.png"),
  ("dragon-6-5-2","Dragon 6/6 // Dragon 5/5","Edição II","Mockup - Dragão 5 e 6 v2.png","Dragão 5 e 6 v2 - Dragão escarlate entre bétulas.png","Dragão 5 e 6 v2 -Dragão gótico com asas de vitral.png"),
+ ("elf-ninja-1","Elf Warrior // Ninja","Edição I","Mockup - Elf e Ninja.png","Elf e Ninja - Investida élfica sobre besouro turquesa.png","Elf e Ninja - Ninja surfando em um tsuru gigante.png"),
 ]
 def save(src, dst, w, q):
     if os.path.exists(os.path.join(OUT, dst)): return
