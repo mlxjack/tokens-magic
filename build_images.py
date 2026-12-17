@@ -22,8 +22,11 @@ T = [  # id, nome, linha, mockup, frente, verso
  ("monarch-manapool-2","The Monarch // Mana Pool","Edição II","Mockup - monarca e pool v2.png","monarca e pool v2 - A coroa derretida do monarca.png","monarca e pool v2 - Rastreador de mana psicodélico.png"),
  ("zombie-soldier-1","Zombie // Soldier","Edição I","Mockup - zumbi soldado.png","zumbi soldado costas.png","zumbi soldado frente.png"),
  ("zombie-soldier-2","Zombie // Soldier","Edição II","Mockup - zumbi soldado v2.png","zumbi soldado costas v2.png","zumbi soldado frente v2.png"),
+ ("dragon-5-6-1","Dragon 5/5 // Dragon 6/6","Edição I","Mockup - Dragão 5 e 6 v1.png","Dragão 5 e 6 v1 - Dragão adormecido sob aurora boreal.png","Dragão 5 e 6 v1 Dragão vermelho de cabeça para baixo.png"),
+ ("dragon-6-5-2","Dragon 6/6 // Dragon 5/5","Edição II","Mockup - Dragão 5 e 6 v2.png","Dragão 5 e 6 v2 - Dragão escarlate entre bétulas.png","Dragão 5 e 6 v2 -Dragão gótico com asas de vitral.png"),
 ]
 def save(src, dst, w, q):
+    if os.path.exists(os.path.join(OUT, dst)): return
     im = Image.open(os.path.join(SRC, src)).convert("RGB")
     h = round(im.height * w / im.width)
     im.resize((w, h), Image.LANCZOS).save(os.path.join(OUT, dst), "WEBP", quality=q, method=6)

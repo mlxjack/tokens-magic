@@ -1,5 +1,5 @@
 // Backend da lista de pedidos de tokens. Um único Durable Object guarda tudo (consistente, sem corrida).
-const TOKENS = new Set(["food-blood-1","food-blood-2","food-blood-3","goblin-saproling-1","goblin-saproling-2","goblin-saproling-3","clue-treasure-1","treasure-clue-2","treasure-clue-3","eldrazi-spirit-1","eldrazi-spirit-2","bird-squirrel-1","squirrel-bird-2","bird-squirrel-3","monarch-manapool-1","monarch-manapool-2","zombie-soldier-1","zombie-soldier-2"]);
+const TOKENS = new Set(["food-blood-1","food-blood-2","food-blood-3","goblin-saproling-1","goblin-saproling-2","goblin-saproling-3","clue-treasure-1","treasure-clue-2","treasure-clue-3","eldrazi-spirit-1","eldrazi-spirit-2","bird-squirrel-1","squirrel-bird-2","bird-squirrel-3","monarch-manapool-1","monarch-manapool-2","zombie-soldier-1","zombie-soldier-2","dragon-5-6-1","dragon-6-5-2"]);
 const ORIGINS = ["https://mlxjack.github.io"];
 const MAX_QTY = 50;
 

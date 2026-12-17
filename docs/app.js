@@ -331,7 +331,7 @@
 
   /* ---------- start ---------- */
   fetch("tokens.json").then(r => r.json()).then(async t => {
-    TOKENS = t; buildGrid(); intro(); render();
+    TOKENS = t; $$(".n-tokens").forEach(e => e.textContent = t.length); buildGrid(); intro(); render();
     await load();
     const m = location.hash.match(/^#t\/(.+)$/); if (m && TOKENS.some(x => x.id === m[1])) openModal(m[1]);
     tryAdmin();
